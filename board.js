@@ -7,6 +7,7 @@ function deal() {
   const [a, b, c] = [0, 1, 4].sort(() => Math.random() - .5);
   tubes = [[a, a, a, b], [b, b, b, c], [c, c, c, a], []].sort(() => Math.random() - .5);
   held = null;
+  spoken.textContent = "";
   board.replaceChildren(...tubes.map((_, i) => {
     const bottle = document.createElement("button");
     bottle.className = "bottle";
